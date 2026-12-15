@@ -1,0 +1,35 @@
+name: LidarScanner
+options:
+  bundleIdPrefix: nl.dixinyuraz
+  deploymentTarget:
+    iOS: "16.0"
+settings:
+  base:
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    SWIFT_VERSION: "5.0"
+targets:
+  LidarScanner:
+    type: application
+    platform: iOS
+    sources:
+      - path: LidarScanner
+    info:
+      path: LidarScanner/Info.plist
+      properties:
+        CFBundleDisplayName: "3D Scanner"
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        NSCameraUsageDescription: "De camera en LiDAR-sensor zijn nodig om je omgeving in 3D te scannen."
+        UIRequiredDeviceCapabilities: [arkit]
+        UILaunchScreen: {}
+        UIFileSharingEnabled: true
+        LSSupportsOpeningDocumentsInPlace: true
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        ITSAppUsesNonExemptEncryption: false
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: nl.dixinyuraz.lidarscanner
+        TARGETED_DEVICE_FAMILY: "1"
+        GENERATE_INFOPLIST_FILE: NO
+        ASSETCATALOG_COMPILER_APPICON_NAME: ""

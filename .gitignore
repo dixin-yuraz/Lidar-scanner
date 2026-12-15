@@ -1,0 +1,7 @@
+*.xcodeproj
+LidarScanner/Info.plist
+build/
+Payload/
+*.ipa
+xcodebuild.log
+.DS_Store
