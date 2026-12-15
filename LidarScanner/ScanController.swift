@@ -15,13 +15,14 @@ final class ScanController: NSObject, ObservableObject, ARSessionDelegate {
     @Published var errorMessage: String?
     @Published var isExporting = false
 
-    let arView = ARView(frame: .zero, cameraMode: .ar, automaticallyConfigureSession: false)
+    let arView: ARView
 
     static var isSupported: Bool {
         ARWorldTrackingConfiguration.supportsSceneReconstruction(.mesh)
     }
 
     override init() {
+        arView = ARView(frame: .zero, cameraMode: .ar, automaticallyConfigureSession: false)
         super.init()
         arView.session.delegate = self
         arView.renderOptions.insert(.disableMotionBlur)
